@@ -37,9 +37,6 @@
     "Present"
   )[
     - CEO: Claire Delaunay
-    - Training and evaluating VLAs and vision models for robotics control.
-    - Developing agentic frameworks for robotics
-    - Deploying end-to-end infrastructure : data-collection, simulation, networking, videos
     - More public information soon..
   ]
 
@@ -83,7 +80,6 @@
     - #link("https://luma.com/7xkp31u4")[SWARM, The World’s Largest Swarm Robotics Hackathon (Canada)]
     - #link("https://luma.com/mistralhack-sanfrancisco?tk=5OVyT1")[Mistral AI Worldwide Hackathon 2026: build the next era of AI (San Francisco)]
     - #link("https://luma.com/zsaa3r3d?tk=BmAVah")[Seeed 2026 Embodied AI Hackathon in Santa Clara : won 2nd prize]
-    - #link("https://luma.com/robohacks-at-YC?tk=2BHGQB")[RoboHacks : NASA, Deepmind, YC (San Francisco)]
   ]
 ]
 
